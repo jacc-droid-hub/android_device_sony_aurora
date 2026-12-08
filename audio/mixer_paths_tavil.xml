@@ -2212,8 +2212,8 @@
 
     <path name="stereo-mic">
         <path name="stereo-mic-common" />
-        <ctl name="DEC8 Volume" value="86" />
-        <ctl name="DEC7 Volume" value="90" />
+        <ctl name="DEC8 Volume" value="90" />
+        <ctl name="DEC7 Volume" value="92" />
     </path>
 
     <path name="speaker-mono-mic-common">
@@ -2631,8 +2631,8 @@
 
     <path name="camcorder-mic">
         <path name="camcorder-mic-common" />
-        <ctl name="DEC8 Volume" value="86" />
-        <ctl name="DEC7 Volume" value="90" />
+        <ctl name="DEC8 Volume" value="90" />
+        <ctl name="DEC7 Volume" value="92" />
     </path>
 
     <path name="bt-sco-headset">
