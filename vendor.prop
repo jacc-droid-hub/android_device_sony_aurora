@@ -23,5 +23,5 @@ ro.vendor.usb.pid_suffix=1FB
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=420
-# XperiaParts: the panel's real density (~424 ppi), offered next to stock in the density switch
+# XperiaParts: the panel's real density (~380 ppi at the 1080x1920 it runs), offered next to stock in the density switch
 ro.vendor.xperiaparts.panel_density=380
