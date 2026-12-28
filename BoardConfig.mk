@@ -10,7 +10,7 @@
 DEVICE_PATH := device/sony/aurora
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := H8166,H8116,aurora,aurora_dual
+TARGET_OTA_ASSERT_DEVICE := H8166,H8116,aurora,aurora_dual,SO-04K,SOV38
 
 # Display: 280 dpi, the same physical UI size as the XA2 at 320 and the XZ2C at 360 (about
 # 0.75 x ppi). The 5.8" 4K panel runs the UI at 1920x1080 (~380 ppi). Stock is 420.
